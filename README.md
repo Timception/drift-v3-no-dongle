@@ -1,11 +1,11 @@
-# Drift Keyboard V3 by Timception (Dongle Version)  
+# Drift Keyboard V3 by Timception (BLE Version)  
 
 ![Drift Keyboard V3 by Timception](https://github.com/Timception/drift-v3-dongle/blob/main/keymap-drawer/DriftJTK-HyperfusenoBG.png)
 
 Firmware for the **Drift Keyboard V3 by Timception** with **ZMK Studio** enabled.  
 You can customize your layout directly in [ZMK Studio](https://studio.zmk.dev)  
 
-**Mac users can setup this keyboard** [following this guide](https://github.com/Timception/drift-v3-dongle/tree/main/precompiled-firmware/Mac-OS-keys/)  
+This readme has not been fully updated from the original V3 - you may need to refer to ZMK documentation to see the bluetooth functions.  
 
 ---
 
