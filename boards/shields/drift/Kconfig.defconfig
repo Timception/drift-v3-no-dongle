@@ -1,7 +1,7 @@
 if SHIELD_DRIFT_LEFT_CENTRAL
 
 config ZMK_KEYBOARD_NAME
-    default "Drift V3"
+    default "Drift V3 BLE"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
